@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.033",
+  "version": "2026.12.034",
   "url": "https://raw.githubusercontent.com/stephandeklonia-source/lilygo-eboat-firmware/main/firmware.bin",
-  "size": 1886128,
-  "crc32": 1239204347,
+  "size": 1886352,
+  "crc32": 2071235816,
   "min_motorio": "2026.10.051"
 }
