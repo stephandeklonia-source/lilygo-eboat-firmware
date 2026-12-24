@@ -60,6 +60,12 @@ gebeurt dat vanzelf, zolang de pc aanstaat en de iPhone op hetzelfde wifi-netwer
 AltStore ververst de handtekening vanzelf op de achtergrond, zolang AltServer op de
 computer draait en de iPhone regelmatig op hetzelfde wifi-netwerk zit.
 
+## Live Activity (toegangsscherm)
+
+De Live Activity zit als *app-extensie* in de `.ipa`. Vraagt de tool bij het installeren of
+app-extensies verwijderd moeten worden, laat ze dan staan. Zonder extensie werkt de rest van
+de app gewoon, maar verschijnt er niets op het toegangsscherm.
+
 ## Eerste keer openen op de iPhone
 
 1. **Ontwikkelaarsmodus aanzetten** (iOS 16 en nieuwer): *Instellingen → Privacy en
